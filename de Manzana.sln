@@ -1,9 +1,15 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.11.35327.3
+# Visual Studio Version 18
+VisualStudioVersion = 18.4.11605.240 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "de Manzana", "de Manzana.csproj", "{F68EDFB3-DF2C-4B76-B68D-7F110ABC5CBE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LoadTransaction", "LoadTransaction\LoadTransaction.csproj", "{142372D0-01F5-4BE5-9389-0451F7CC704C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LoadTransactionNetwork", "LoadTransactionNetwork\LoadTransactionNetwork.csproj", "{5B5C4983-A75B-4274-98DE-13319BEAA6F4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LoadTransactionService", "LoadTransactionService\LoadTransactionService.csproj", "{E87A992E-44C9-4DC1-9417-9E5041CF75F0}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +21,18 @@ Global
 		{F68EDFB3-DF2C-4B76-B68D-7F110ABC5CBE}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{F68EDFB3-DF2C-4B76-B68D-7F110ABC5CBE}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{F68EDFB3-DF2C-4B76-B68D-7F110ABC5CBE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{142372D0-01F5-4BE5-9389-0451F7CC704C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{142372D0-01F5-4BE5-9389-0451F7CC704C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{142372D0-01F5-4BE5-9389-0451F7CC704C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{142372D0-01F5-4BE5-9389-0451F7CC704C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5B5C4983-A75B-4274-98DE-13319BEAA6F4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5B5C4983-A75B-4274-98DE-13319BEAA6F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5B5C4983-A75B-4274-98DE-13319BEAA6F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5B5C4983-A75B-4274-98DE-13319BEAA6F4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E87A992E-44C9-4DC1-9417-9E5041CF75F0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E87A992E-44C9-4DC1-9417-9E5041CF75F0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E87A992E-44C9-4DC1-9417-9E5041CF75F0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E87A992E-44C9-4DC1-9417-9E5041CF75F0}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
